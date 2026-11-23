@@ -1,6 +1,6 @@
 # Twin Builder
 
-[![tests](https://github.com/Muat01/twin-builder/actions/workflows/tests.yml/badge.svg)](https://github.com/Muat01/twin-builder/actions/workflows/tests.yml)
+[![tests](https://github.com/Muat01/Twin-Builder/actions/workflows/tests.yml/badge.svg)](https://github.com/Muat01/Twin-Builder/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22C98A.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-6FA8FF.svg)](https://www.python.org/)
 
@@ -198,7 +198,7 @@ ground truth and the log-built twin pass it cleanly.
 ## Getting started
 
 ```bash
-git clone https://github.com/Muat01/twin-builder.git
+git clone https://github.com/Muat01/Twin-Builder.git
 cd twin-builder
 pip install -r requirements.txt
 
