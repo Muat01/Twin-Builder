@@ -1,0 +1,5 @@
+station,position,machines_truth,machines_found,buffer_truth,buffer_found,buffer_identified,note
+Cutting,1,1,1,5,5,False,lower bound only: this buffer never filled in the log
+Machining,2,2,2,5,5,True,"exact: upstream blocking was observed, so the buffer was seen full"
+Assembly,3,1,1,5,5,True,"exact: upstream blocking was observed, so the buffer was seen full"
+Inspection,4,1,1,5,2,False,lower bound only: this buffer never filled in the log

@@ -1,0 +1,2 @@
+injected,tier1_caught,tier1_catch_pct,all_tiers_caught,all_tiers_catch_pct,missed,missed_classes,missed_max_damage_pct,missed_mean_damage_pct,cases_damage_over_5pct,caught_of_damage_over_5pct,catch_pct_damage_over_5pct,clean_twin_errors,clean_twin_warnings
+70,29,41.4,61,87.1,9,buffer_size;cv_zero;unit_minutes_as_seconds,0.46,0.25,32,32,100.0,0,0

@@ -1,0 +1,5 @@
+arm,parameter_source,throughput_twin,throughput_truth,throughput_err_pct,wip_err_pct,flow_err_pct,checker_errors,checker_codes
+text + standing guess,"cycle times as written in the text, variability and reliability guessed",17.675,16.358,8.05,15.68,10.29,1,KPI_MISMATCH
+fitted from 1 day of log,all parameters fitted from the log,17.064,16.358,4.31,1.31,-1.9,0,
+fitted from 20 days of log,all parameters fitted from the log,16.334,16.358,-0.15,-0.1,-0.15,0,
+text structure + fitted parameters,"structure from the text, parameters fitted from 20 days of log",16.324,16.358,-0.21,0.07,0.09,0,

@@ -1,0 +1,8 @@
+# Pinned: Plotly >= 6 needs a browser to export images, so figure export uses
+# the last 5.x with the matching kaleido.
+simpy>=4.1.1
+streamlit>=1.50
+pandas>=2.2
+plotly==5.24.1
+kaleido==0.2.1
+pytest>=8.0

@@ -1,0 +1,71 @@
+error_class,kind,seed,change,tier1_flagged,tier1_error,all_tiers_flagged,codes,runnable,throughput_err_pct
+order_swap,structural,0,swapped Machining and Assembly,False,False,True,KPI_MISMATCH;WRONG_ORDER,True,0.92
+order_swap,structural,1,swapped Cutting and Machining,False,False,True,KPI_MISMATCH;WRONG_ORDER,True,-0.09
+order_swap,structural,2,swapped Cutting and Machining,False,False,True,KPI_MISMATCH;WRONG_ORDER,True,-0.09
+order_swap,structural,3,swapped Cutting and Machining,False,False,True,KPI_MISMATCH;WRONG_ORDER,True,-0.09
+order_swap,structural,4,swapped Cutting and Machining,False,False,True,KPI_MISMATCH;WRONG_ORDER,True,-0.09
+station_dropped,structural,0,dropped Inspection,False,False,True,MISSING_STATION,True,3.16
+station_dropped,structural,1,dropped Machining,False,False,True,MISSING_STATION,True,30.9
+station_dropped,structural,2,dropped Cutting,False,False,True,MISSING_STATION,True,0.12
+station_dropped,structural,3,dropped Machining,False,False,True,MISSING_STATION,True,30.9
+station_dropped,structural,4,dropped Machining,False,False,True,MISSING_STATION,True,30.9
+station_invented,structural,0,invented a 'Deburring' station at position 4,False,False,True,UNKNOWN_STATION,True,0.12
+station_invented,structural,1,invented a 'Deburring' station at position 2,False,False,True,UNKNOWN_STATION,True,-42.59
+station_invented,structural,2,invented a 'Deburring' station at position 1,False,False,True,UNKNOWN_STATION,True,0.08
+station_invented,structural,3,invented a 'Deburring' station at position 2,False,False,True,UNKNOWN_STATION,True,-42.59
+station_invented,structural,4,invented a 'Deburring' station at position 2,False,False,True,UNKNOWN_STATION,True,-42.59
+machine_count,structural,0,Inspection: machines 1 -> 2,False,False,True,WRONG_MACHINE_COUNT,True,-0.11
+machine_count,structural,1,Machining: machines 2 -> 1,False,False,True,KPI_MISMATCH;WRONG_MACHINE_COUNT,True,-49.9
+machine_count,structural,2,Cutting: machines 1 -> 2,False,False,True,WRONG_MACHINE_COUNT,True,0.33
+machine_count,structural,3,Machining: machines 2 -> 1,False,False,True,KPI_MISMATCH;WRONG_MACHINE_COUNT,True,-49.9
+machine_count,structural,4,Machining: machines 2 -> 1,False,False,True,KPI_MISMATCH;WRONG_MACHINE_COUNT,True,-49.9
+buffer_size,structural,0,Inspection: buffer 2 -> 20,False,False,False,,True,-0.21
+buffer_size,structural,1,Machining: buffer 5 -> 50,False,False,True,KPI_MISMATCH,True,-0.52
+buffer_size,structural,2,Cutting: buffer 5 -> 50,False,False,False,,True,-0.15
+buffer_size,structural,3,Machining: buffer 5 -> 50,False,False,True,KPI_MISMATCH,True,-0.52
+buffer_size,structural,4,Machining: buffer 5 -> 50,False,False,True,KPI_MISMATCH,True,-0.52
+duplicate_name,structural,0,station 3 renamed to 'Cutting' (duplicate),True,True,True,DUP_NAME,True,-0.15
+duplicate_name,structural,1,station 2 renamed to 'Cutting' (duplicate),True,True,True,DUP_NAME,True,-0.15
+duplicate_name,structural,2,station 2 renamed to 'Cutting' (duplicate),True,True,True,DUP_NAME,True,-0.15
+duplicate_name,structural,3,station 2 renamed to 'Cutting' (duplicate),True,True,True,DUP_NAME,True,-0.15
+duplicate_name,structural,4,station 2 renamed to 'Cutting' (duplicate),True,True,True,DUP_NAME,True,-0.15
+unit_seconds_as_minutes,parametric,0,Inspection: mean_time 2.1948 -> 131.688 (seconds read as minutes),True,False,True,KPI_MISMATCH;LITTLE_LAW;UNIT_SUSPECT,True,-97.31
+unit_seconds_as_minutes,parametric,1,Machining: mean_time 6.00906 -> 360.544 (seconds read as minutes),True,False,True,KPI_MISMATCH;UNIT_SUSPECT,True,-98.33
+unit_seconds_as_minutes,parametric,2,Cutting: mean_time 1.99245 -> 119.547 (seconds read as minutes),True,False,True,KPI_MISMATCH;UNIT_SUSPECT,True,-97.16
+unit_seconds_as_minutes,parametric,3,Machining: mean_time 6.00906 -> 360.544 (seconds read as minutes),True,False,True,KPI_MISMATCH;UNIT_SUSPECT,True,-98.33
+unit_seconds_as_minutes,parametric,4,Machining: mean_time 6.00906 -> 360.544 (seconds read as minutes),True,False,True,KPI_MISMATCH;UNIT_SUSPECT,True,-98.33
+unit_minutes_as_seconds,parametric,0,Inspection: mean_time 2.1948 -> 0.03658 (minutes read as seconds),False,False,False,,True,-0.23
+unit_minutes_as_seconds,parametric,1,Machining: mean_time 6.00906 -> 0.100151 (minutes read as seconds),False,False,True,KPI_MISMATCH,True,31.17
+unit_minutes_as_seconds,parametric,2,Cutting: mean_time 1.99245 -> 0.0332074 (minutes read as seconds),False,False,False,,True,0.01
+unit_minutes_as_seconds,parametric,3,Machining: mean_time 6.00906 -> 0.100151 (minutes read as seconds),False,False,True,KPI_MISMATCH,True,31.17
+unit_minutes_as_seconds,parametric,4,Machining: mean_time 6.00906 -> 0.100151 (minutes read as seconds),False,False,True,KPI_MISMATCH,True,31.17
+mean_time_doubled,parametric,0,Inspection: mean_time 2.1948 -> 4.3896,False,False,True,KPI_MISMATCH,True,-20.23
+mean_time_doubled,parametric,1,Machining: mean_time 6.00906 -> 12.0181,False,False,True,KPI_MISMATCH,True,-49.95
+mean_time_doubled,parametric,2,Cutting: mean_time 1.99245 -> 3.98489,False,False,True,KPI_MISMATCH,True,-17.38
+mean_time_doubled,parametric,3,Machining: mean_time 6.00906 -> 12.0181,False,False,True,KPI_MISMATCH,True,-49.95
+mean_time_doubled,parametric,4,Machining: mean_time 6.00906 -> 12.0181,False,False,True,KPI_MISMATCH,True,-49.95
+cv_zero,parametric,0,Inspection: cv -> 0 (deterministic),False,False,False,,True,-0.15
+cv_zero,parametric,1,Machining: cv -> 0 (deterministic),False,False,False,,True,-0.46
+cv_zero,parametric,2,Cutting: cv -> 0 (deterministic),False,False,False,,True,-0.15
+cv_zero,parametric,3,Machining: cv -> 0 (deterministic),False,False,False,,True,-0.46
+cv_zero,parametric,4,Machining: cv -> 0 (deterministic),False,False,False,,True,-0.46
+cv_negative,parametric,0,Inspection: cv -> -0.25,True,True,True,OUT_OF_RANGE,True,-0.15
+cv_negative,parametric,1,Machining: cv -> -0.25,True,True,True,OUT_OF_RANGE,True,-0.46
+cv_negative,parametric,2,Cutting: cv -> -0.25,True,True,True,OUT_OF_RANGE,True,-0.15
+cv_negative,parametric,3,Machining: cv -> -0.25,True,True,True,OUT_OF_RANGE,True,-0.46
+cv_negative,parametric,4,Machining: cv -> -0.25,True,True,True,OUT_OF_RANGE,True,-0.46
+scrap_percent,parametric,0,Inspection: scrap_rate 0.0300371 -> 3.00371 (percent as probability),True,True,True,OUT_OF_RANGE;SCRAP_SUSPECT,True,-100.0
+scrap_percent,parametric,1,Machining: scrap_rate 0.0203788 -> 2.03788 (percent as probability),True,True,True,OUT_OF_RANGE;SCRAP_SUSPECT,True,-100.0
+scrap_percent,parametric,2,Cutting: scrap_rate 0.00477327 -> 0.477327 (percent as probability),False,False,True,KPI_MISMATCH,True,-15.28
+scrap_percent,parametric,3,Machining: scrap_rate 0.0203788 -> 2.03788 (percent as probability),True,True,True,OUT_OF_RANGE;SCRAP_SUSPECT,True,-100.0
+scrap_percent,parametric,4,Machining: scrap_rate 0.0203788 -> 2.03788 (percent as probability),True,True,True,OUT_OF_RANGE;SCRAP_SUSPECT,True,-100.0
+mtbf_mttr_swapped,parametric,0,Machining: MTBF and MTTR swapped,True,False,True,KPI_MISMATCH;MTBF_MTTR_SUSPECT,True,-86.14
+mtbf_mttr_swapped,parametric,1,Cutting: MTBF and MTTR swapped,True,False,True,ABOVE_CAPACITY;KPI_MISMATCH;MTBF_MTTR_SUSPECT,True,-96.51
+mtbf_mttr_swapped,parametric,2,Cutting: MTBF and MTTR swapped,True,False,True,ABOVE_CAPACITY;KPI_MISMATCH;MTBF_MTTR_SUSPECT,True,-96.51
+mtbf_mttr_swapped,parametric,3,Cutting: MTBF and MTTR swapped,True,False,True,ABOVE_CAPACITY;KPI_MISMATCH;MTBF_MTTR_SUSPECT,True,-96.51
+mtbf_mttr_swapped,parametric,4,Cutting: MTBF and MTTR swapped,True,False,True,ABOVE_CAPACITY;KPI_MISMATCH;MTBF_MTTR_SUSPECT,True,-96.51
+negative_time,parametric,0,Inspection: mean_time -> -2,True,True,True,OUT_OF_RANGE,False,
+negative_time,parametric,1,Machining: mean_time -> -2,True,True,True,OUT_OF_RANGE,False,
+negative_time,parametric,2,Cutting: mean_time -> -2,True,True,True,OUT_OF_RANGE,False,
+negative_time,parametric,3,Machining: mean_time -> -2,True,True,True,OUT_OF_RANGE,False,
+negative_time,parametric,4,Machining: mean_time -> -2,True,True,True,OUT_OF_RANGE,False,

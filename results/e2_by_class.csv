@@ -1,0 +1,15 @@
+error_class,kind,cases,tier1_catch_pct,all_tiers_catch_pct,unrunnable_cases,throughput_damage_pct_mean
+order_swap,structural,5,0.0,100.0,0,0.26
+station_dropped,structural,5,0.0,100.0,0,19.2
+station_invented,structural,5,0.0,100.0,0,25.59
+machine_count,structural,5,0.0,100.0,0,30.03
+buffer_size,structural,5,0.0,60.0,0,0.38
+duplicate_name,structural,5,100.0,100.0,0,0.15
+unit_seconds_as_minutes,parametric,5,100.0,100.0,0,97.89
+unit_minutes_as_seconds,parametric,5,0.0,60.0,0,18.75
+mean_time_doubled,parametric,5,0.0,100.0,0,37.49
+cv_zero,parametric,5,0.0,0.0,0,0.34
+cv_negative,parametric,5,100.0,100.0,0,0.34
+scrap_percent,parametric,5,80.0,100.0,0,83.06
+mtbf_mttr_swapped,parametric,5,100.0,100.0,0,94.44
+negative_time,parametric,5,100.0,100.0,5,
